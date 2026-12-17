@@ -1,0 +1,24 @@
+{
+  "nome": "cafe-aurora-ficticio",
+  "palette": { "w": "#F5F5F2", "l": "#FFD23F", "o": "#15171A", "s": "#A0A3A1" },
+  "fonts": {
+    "main": { "family": "DejaVu Sans", "file": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "weight": "700" },
+    "mono": { "family": "DejaVu Sans Mono", "file": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", "weight": "700" }
+  },
+  "cards": { "dark": "bg_dark.png", "light": "bg_light.png" },
+  "marks": {
+    "marker": "marker.png",
+    "underline_dark": "underline_dark.png",
+    "underline_light": "underline_light.png",
+    "circle_dark": "circle_dark.png",
+    "circle_light": "circle_light.png"
+  },
+  "caption": {
+    "font_name": "DejaVu Sans",
+    "font_file": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "size": 74,
+    "weight": 700,
+    "x": 540,
+    "y": 1540
+  }
+}

@@ -1,0 +1,19 @@
+Projeto original: https://github.com/browser-use/video-use
+Autor: Browser Use. Licença MIT (arquivo LICENSE).
+Commit de base: 92c2b34e44c205cbc2acae7f6ca7c1c219d5dd66
+Commit revisado, com incorporação parcial: 43cfc566833548093455c9d4a46bd69913b7e552 (ver references/upstream-merge.md)
+
+Esta é uma versão adaptada. Mudanças principais:
+- transcrição pela AssemblyAI no lugar do ElevenLabs Scribe;
+- bordas de corte pela energia da voz (helpers/edge_energy.py), com o Silero VAD como conferência;
+- conferência de cada trecho (helpers/range_gates.py, range_hygiene.py e restart_checks.py) e das emendas do vídeo pronto;
+- áudio remontado na duração exata de cada trecho, para não atrasar a cada emenda;
+- geração de XML para o Premiere (helpers/premiere_xml.py);
+- padrões de edição para vídeo falado, em português, no SKILL.md;
+- testes próprios em tests/.
+Ficaram de fora as imagens de divulgação (static/ e poster.html) do projeto original.
+
+Outros componentes:
+- models/silero_vad.onnx: Silero VAD v6.2, Silero Team, licença MIT (models/LICENSE-silero-vad.txt).
+- skills/manim-video: veio junto do video-use e tem origem no Hermes Agent, da Nous Research
+  (https://github.com/NousResearch/hermes-agent), licença MIT (skills/manim-video/LICENSE).

@@ -1,0 +1,33 @@
+{
+  "duration": 12.0,
+  "entrada_q": 14,
+  "saida_q": 12,
+  "scenes": [
+    {
+      "start": 0.0, "end": 3.3, "card": "dark",
+      "items": [
+        {"t": "w", "text": "A fila do", "x": 0, "y": 500, "size": 96, "wt": 200, "al": "c", "at": [0.1, 0.25, 0.75]},
+        {"t": "w", "text": "12h", "x": 0, "y": 600, "size": 400, "col": "l", "al": "c", "at": 0.9, "pop": true, "track": -0.06},
+        {"t": "w", "text": "vai", "x": 0, "y": 1050, "size": 96, "wt": 200, "al": "c", "at": 1.5},
+        {"t": "w", "text": "°encolher", "x": 0, "y": 1170, "size": 120, "al": "c", "at": 1.75}
+      ]
+    },
+    {
+      "start": 5.0, "end": 9.5, "card": "light",
+      "items": [
+        {"t": "w", "text": "24", "x": 0, "y": 300, "size": 520, "col": "o", "al": "c", "at": 5.6, "pop": true, "track": -0.06},
+        {"t": "w", "text": "mesas", "x": 0, "y": 830, "size": 170, "col": "o", "al": "c", "at": 6.35},
+        {"t": "w", "text": "sem ~espera", "x": 0, "y": 1120, "size": 120, "col": "o", "al": "c", "at": [6.8, 7.05]},
+        {"t": "w", "text": "sem _senha.", "x": 0, "y": 1300, "size": 120, "col": "o", "al": "c", "at": [7.55, 7.75]}
+      ]
+    },
+    {
+      "start": 9.5, "end": 12.0, "depth": true, "nocap": true, "hold": true,
+      "items": [
+        {"t": "w", "text": "HOJE", "x": 0, "y": 370, "size": 300, "col": "l", "al": "c", "at": 9.6, "pop": true, "layer": "back", "track": -0.05},
+        {"t": "w", "text": "a nossa cozinha roda", "x": 0, "y": 265, "size": 64, "wt": 200, "al": "c", "at": [9.95, 10.05, 10.35, 10.9]},
+        {"t": "w", "text": "com hora marcada.", "x": 0, "y": 1260, "size": 72, "al": "c", "at": [11.2, 11.45, 11.65]}
+      ]
+    }
+  ]
+}

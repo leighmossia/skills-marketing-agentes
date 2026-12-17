@@ -1,0 +1,8 @@
+{
+  "url": "https://evolution.example.com",
+  "fuso_horas": -3,
+  "instancias": {
+    "Suporte": { "chave": "EVOLUTION_API_KEY", "uso": "clientes e grupos da empresa" },
+    "Pessoal": { "chave": "PESSOAL_EVOLUTION_API_KEY", "uso": "só quando o usuário citar este número" }
+  }
+}
