@@ -1,6 +1,6 @@
 # Editor de vídeo completo
 
-Dez skills para um agente que edita vídeo falado: corta pela fala, aplica ritmo, cor, texto em movimento e legenda, confere o resultado e renderiza. Cada pasta é uma skill. Copie a **pasta inteira**, porque várias trazem scripts e arquivos de apoio ao lado do `SKILL.md`.
+Onze skills para um agente que edita vídeo falado: corta pela fala, aplica ritmo, cor, texto em movimento e legenda, confere o resultado e renderiza. Cada pasta é uma skill. Copie a **pasta inteira**, porque várias trazem scripts e arquivos de apoio ao lado do `SKILL.md`.
 
 Para planejar ou editar sem instalar nada, comece pelas skills mais simples em [editor-de-video](../editor-de-video).
 
@@ -12,6 +12,7 @@ Para planejar ou editar sem instalar nada, comece pelas skills mais simples em [
 | [ritmo-cortes-talking-head](ritmo-cortes-talking-head/SKILL.md) | Define ritmo, zoom seco e pausas, e mede cortes de qualquer vídeo | Python 3, numpy, ffmpeg |
 | [conferencia-visual-antes-de-entregar](conferencia-visual-antes-de-entregar/SKILL.md) | Confere se cada imagem bate com a fala e se a gravação de tela está fluida | Python 3, ffmpeg, um leitor de texto em imagem (OCR) |
 | [cor-com-cadeia-de-luts](cor-com-cadeia-de-luts/SKILL.md) | Aplica LUTs (tabelas de cor) numerados na ordem, com exposição medida no rosto | ffmpeg, OpenCV para achar rostos, os seus LUTs |
+| [cor-sony-slog](cor-sony-slog/SKILL.md) | Receita de cor para bruto S-Log das Sony FX30 e a6500, sem DaVinci, com verificação antes do render | Python 3, numpy, OpenCV, ffmpeg |
 | [motion-tipografia-video](motion-tipografia-video/SKILL.md) | Texto em movimento, cartelas e legenda palavra por palavra | Node.js 22+, Chrome, HyperFrames, Python 3, ffmpeg |
 | [motion-designer](motion-designer/SKILL.md) | Faz a animação parecer feita à mão, não de modelo pronto | Um projeto com GSAP ou HyperFrames |
 | [reanimate](reanimate/SKILL.md) | Recria uma animação de um site ou vídeo de referência e compara quadro a quadro | Bun; baixa Chromium e ffmpeg na primeira vez |
@@ -24,7 +25,7 @@ Para planejar ou editar sem instalar nada, comece pelas skills mais simples em [
 1. **video-use.** Siga o [install.md](video-use/install.md) e edite um vídeo curto de teste.
 2. **ritmo-cortes-talking-head** e **conferencia-visual-antes-de-entregar.** Melhoram o corte sem conta nova.
 3. **motion-tipografia-video** e **motion-designer.** Entre aqui quando o corte já sair bom.
-4. **cor-com-cadeia-de-luts**, **b-roll-com-higgsfield** e **reanimate.** Só se o seu trabalho pedir.
+4. **cor-sony-slog** (Sony FX30 ou a6500), **cor-com-cadeia-de-luts** (se você já tem LUTs), **b-roll-com-higgsfield** e **reanimate.** Só se o seu trabalho pedir.
 5. **render-remoto-na-modal.** Quando o computador não der conta.
 6. **whatsapp-evolution.** Se o agente também acompanha clientes.
 
@@ -64,6 +65,6 @@ Regras de estilo, como não usar sombra no texto, terminar na última fala ou ce
 | video-use | Adaptada de [browser-use/video-use](https://github.com/browser-use/video-use). Inclui o modelo [Silero VAD](https://github.com/snakers4/silero-vad) e a skill manim-video, do [Hermes Agent](https://github.com/NousResearch/hermes-agent). Detalhes em [ORIGEM.txt](video-use/ORIGEM.txt) | MIT |
 | motion-designer | [hughminhphan/motion-kit](https://github.com/hughminhphan/motion-kit), de Hugh Phan, sem mudança | MIT |
 | reanimate | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate), de Niaz Morshed, sem mudança | MIT |
-| As outras sete | Criadas para este repositório | A do repositório |
+| As outras oito | Textos e scripts deste repositório. A cor-sony-slog inclui o modelo [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet), do OpenCV Zoo (MIT) | A do repositório; YuNet: MIT |
 
 Os avisos de direitos e os textos das licenças de terceiros estão dentro de cada pasta e precisam acompanhar qualquer cópia. Fontes, LUTs, GSAP, HyperFrames, Chrome e ffmpeg não acompanham as skills: cada um tem a sua própria licença.
