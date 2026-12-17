@@ -1,0 +1,4 @@
+Fonte: https://github.com/hughminhphan/motion-kit
+Commit: 6173e5c408f81f1989435843af3f0788b74bda96 (2026-11-04)
+Autor: Hugh Phan. Licença MIT (arquivo LICENSE).
+Incluído aqui sem mudança de conteúdo.

@@ -1,0 +1,29 @@
+{
+  "words": [
+    {"text": "A", "start": 0.1, "end": 0.2},
+    {"text": "fila", "start": 0.25, "end": 0.7},
+    {"text": "do", "start": 0.75, "end": 0.85},
+    {"text": "meio-dia", "start": 0.9, "end": 1.4},
+    {"text": "vai", "start": 1.5, "end": 1.7},
+    {"text": "encolher", "start": 1.75, "end": 2.2},
+    {"text": "e", "start": 3.5, "end": 3.6},
+    {"text": "eu", "start": 3.65, "end": 3.8},
+    {"text": "mostro,", "start": 3.85, "end": 4.3},
+    {"text": "vinte", "start": 5.5, "end": 5.8},
+    {"text": "e", "start": 5.85, "end": 5.95},
+    {"text": "quatro", "start": 6.0, "end": 6.3},
+    {"text": "mesas", "start": 6.35, "end": 6.7},
+    {"text": "sem", "start": 6.8, "end": 7.0},
+    {"text": "espera,", "start": 7.05, "end": 7.5},
+    {"text": "sem", "start": 7.55, "end": 7.7},
+    {"text": "senha.", "start": 7.75, "end": 8.3},
+    {"text": "hoje", "start": 9.6, "end": 9.9},
+    {"text": "a", "start": 9.95, "end": 10.0},
+    {"text": "nossa", "start": 10.05, "end": 10.3},
+    {"text": "cozinha", "start": 10.35, "end": 10.8},
+    {"text": "roda", "start": 10.9, "end": 11.1},
+    {"text": "com", "start": 11.2, "end": 11.4},
+    {"text": "hora", "start": 11.45, "end": 11.6},
+    {"text": "marcada.", "start": 11.65, "end": 11.95}
+  ]
+}

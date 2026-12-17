@@ -1,0 +1,5 @@
+Fonte: https://github.com/NiazMorshed2007/reanimate
+Commit: 3f7a55a2986a84ca2173e86ee9127eefe31d046d (2026-10-31)
+Autor: Niaz Morshed. Licença MIT (arquivo LICENSE).
+Incluído aqui sem mudança de conteúdo e sem as dependências: node_modules não acompanha a skill.
+Para instalar: tenha o Bun (https://bun.sh) e rode "bash scripts/setup.sh". Ele baixa Playwright, Chromium e ffmpeg.
