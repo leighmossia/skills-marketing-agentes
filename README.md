@@ -1,6 +1,6 @@
 # Skills de marketing para agentes
 
-Coleção de 29 skills para 10 funções de marketing e operação. Há também um [pacote completo de edição de vídeo](Marketing/editor-de-video-completo/README.md), com mais dez skills. Em `Marketing/<função>/<skill>/`, cada arquivo `SKILL.md` pode ser instalado individualmente e usado com as ferramentas autorizadas do agente.
+Coleção de 29 skills para 10 funções de marketing e operação. Há também um [pacote completo de edição de vídeo](Marketing/editor-de-video-completo/README.md), com mais onze skills. Em `Marketing/<função>/<skill>/`, cada arquivo `SKILL.md` pode ser instalado individualmente e usado com as ferramentas autorizadas do agente.
 
 ## Matriz de instalação
 
@@ -13,7 +13,7 @@ Coleção de 29 skills para 10 funções de marketing e operação. Há também 
 | Copywriter | [redacao-persuasiva](Marketing/copywriter/redacao-persuasiva/SKILL.md), [guia-de-voz](Marketing/copywriter/guia-de-voz/SKILL.md) | [roteiro-de-video-de-vendas](Marketing/copywriter/roteiro-de-video-de-vendas/SKILL.md) |
 | Designer | [design-de-pecas-sociais](Marketing/designer/design-de-pecas-sociais/SKILL.md) | [direcao-de-imagem-gerada](Marketing/designer/direcao-de-imagem-gerada/SKILL.md), [adaptacao-e-fechamento-de-arte](Marketing/designer/adaptacao-e-fechamento-de-arte/SKILL.md) |
 | Editor de vídeo | [edicao-de-video](Marketing/editor-de-video/edicao-de-video/SKILL.md), [decupagem-de-gravacao](Marketing/editor-de-video/decupagem-de-gravacao/SKILL.md) | [motion-graphics](Marketing/editor-de-video/motion-graphics/SKILL.md) |
-| Editor de vídeo completo | [Pacote com dez skills](Marketing/editor-de-video-completo/README.md), com scripts: comece por [video-use](Marketing/editor-de-video-completo/video-use/SKILL.md). Copie a pasta inteira de cada skill | Ritmo, cor, texto em movimento, b-roll com IA, render remoto e WhatsApp. Veja o README do pacote |
+| Editor de vídeo completo | [Pacote com onze skills](Marketing/editor-de-video-completo/README.md), com scripts: comece por [video-use](Marketing/editor-de-video-completo/video-use/SKILL.md). Copie a pasta inteira de cada skill | Ritmo, cor, texto em movimento, b-roll com IA, render remoto e WhatsApp. Veja o README do pacote |
 | Gestor de Tráfego | [relatorio-midia-paga](Marketing/gestor-de-trafego/relatorio-midia-paga/SKILL.md), [auditoria-de-midia-paga](Marketing/gestor-de-trafego/auditoria-de-midia-paga/SKILL.md) | [teste-de-criativos](Marketing/gestor-de-trafego/teste-de-criativos/SKILL.md) |
 | Head de Marketing | [contexto-de-posicionamento](Marketing/head-de-marketing/contexto-de-posicionamento/SKILL.md), [desenho-de-oferta](Marketing/head-de-marketing/desenho-de-oferta/SKILL.md) | [plano-de-lancamento](Marketing/head-de-marketing/plano-de-lancamento/SKILL.md) |
 | Landing Page | [anatomia-de-landing-page](Marketing/landing-page/anatomia-de-landing-page/SKILL.md), [implementacao-de-landing-page](Marketing/landing-page/implementacao-de-landing-page/SKILL.md) | [medicao-de-landing-page](Marketing/landing-page/medicao-de-landing-page/SKILL.md) |
