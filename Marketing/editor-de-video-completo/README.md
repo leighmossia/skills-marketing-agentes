@@ -65,6 +65,13 @@ Regras de estilo, como não usar sombra no texto, terminar na última fala ou ce
 | video-use | Adaptada de [browser-use/video-use](https://github.com/browser-use/video-use). Inclui o modelo [Silero VAD](https://github.com/snakers4/silero-vad) e a skill manim-video, do [Hermes Agent](https://github.com/NousResearch/hermes-agent). Detalhes em [ORIGEM.txt](video-use/ORIGEM.txt) | MIT |
 | motion-designer | [hughminhphan/motion-kit](https://github.com/hughminhphan/motion-kit), de Hugh Phan, sem mudança | MIT |
 | reanimate | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate), de Niaz Morshed, sem mudança | MIT |
-| As outras oito | Textos e scripts deste repositório. A cor-sony-slog inclui o modelo [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet), do OpenCV Zoo (MIT) | A do repositório; YuNet: MIT |
+| b-roll-com-higgsfield | Textos e scripts deste repositório | [MIT](b-roll-com-higgsfield/LICENSE) |
+| conferencia-visual-antes-de-entregar | Textos e scripts deste repositório | [MIT](conferencia-visual-antes-de-entregar/LICENSE) |
+| cor-com-cadeia-de-luts | Textos e scripts deste repositório | [MIT](cor-com-cadeia-de-luts/LICENSE) |
+| motion-tipografia-video | Textos e scripts deste repositório | [MIT](motion-tipografia-video/LICENSE) |
+| render-remoto-na-modal | Textos e scripts deste repositório | [MIT](render-remoto-na-modal/LICENSE) |
+| ritmo-cortes-talking-head | Textos e scripts deste repositório | [MIT](ritmo-cortes-talking-head/LICENSE) |
+| whatsapp-evolution | Textos e scripts deste repositório | [MIT](whatsapp-evolution/LICENSE) |
+| cor-sony-slog | Textos e scripts deste repositório. Inclui o modelo [YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet), do OpenCV Zoo | Licença ainda não definida. YuNet: [MIT](cor-sony-slog/assets/LICENSE-yunet.txt) |
 
 Os avisos de direitos e os textos das licenças de terceiros estão dentro de cada pasta e precisam acompanhar qualquer cópia. Fontes, LUTs, GSAP, HyperFrames, Chrome e ffmpeg não acompanham as skills: cada um tem a sua própria licença.
